@@ -1,3 +1,7 @@
+## 🌐 Live Projects
+
+- Wise Balance: https://emondev404.github.io/Wise-Balance/
+
 # Wise Balance
 
 Wise Balance is a lightweight web app for splitting event expenses in JPY.
