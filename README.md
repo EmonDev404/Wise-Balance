@@ -1,6 +1,6 @@
 ## 🌐 Live Projects
 
-- Wise Balance: https://emondev404.github.io/Wise-Balance/
+- Wise Balance: https://emon-bytes.github.io/Wise-Balance/
 
 # Wise Balance
 
